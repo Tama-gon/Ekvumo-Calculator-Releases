@@ -1,0 +1,20 @@
+name: Ekvumo release event
+
+# A release runs on a tag. Only main may deploy to the github-pages environment.
+# Signal the Pages workflow without granting this job access to the repository.
+on:
+  release:
+    types: [published, edited, unpublished, deleted]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release.yml']
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request a refresh of the public installer links
+        run: echo "Refresh Ekvumo downloads after $GITHUB_EVENT_NAME on $GITHUB_REF"
