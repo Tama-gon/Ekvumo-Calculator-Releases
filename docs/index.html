@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Открывайте калькулятор по NumLock. Вводите дроби, степени и корни как на бумаге, считайте с единицами измерения и валютами в одной формуле.">
+<link rel="canonical" href="https://tama-gon.github.io/Ekvumo-Calculator-Releases/">
+<link rel="alternate" hreflang="ru" href="https://tama-gon.github.io/Ekvumo-Calculator-Releases/">
+<link rel="alternate" hreflang="en" href="https://tama-gon.github.io/Ekvumo-Calculator-Releases/index-en.html">
+<title>Ekvumo Calculator · Инженерный калькулятор для Windows</title>
+<link rel="icon" href="images/ekvumo.png"><link rel="stylesheet" href="ekvumo.css"></head>
+<body class="landing">
+<header class="grid">
+  <div class="logo"><img src="images/ekvumo.png" width="34" height="34" alt="">Ekvumo Calculator <span>Бета</span></div>
+  <div class="actions"><a href="https://github.com/Tama-gon/Ekvumo-Calculator-Releases" target="_blank" rel="noopener noreferrer">GitHub<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://tally.so/r/8NdPBP" target="_blank" rel="noopener noreferrer">Обратная связь<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><nav class="language" aria-label="Язык"><a lang="ru" aria-current="page" hreflang="ru" href="index.html">RU</a><a lang="en"  hreflang="en" href="index-en.html">EN</a></nav></div>
+ </header>
+ <main>
+  <section class="hero grid">
+   <div class="intro">
+    <h1>Инженерный <br>калькулятор<br><span>по <b class="num">NumLock</b></span></h1>
+    <p>Дроби, степени и корни выглядят как на бумаге. Единицы измерения и валюты можно вводить прямо в формулу.</p>
+    <a class="download" href="https://github.com/Tama-gon/Ekvumo-Calculator-Releases/releases"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Скачать для Windows</a>
+    <div class="spec"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/></svg>Windows 11 x64 <i></i> .NET уже в установщике</div>
+    <div class="mirror"><a href="https://grand-storm.sourcecraft.site/ekvumo-calculator/Ekvumo.Calculator-beta-Setup.exe">Скачать с SourceCraft ↗</a></div>
+   </div>
+   <div class="showcase" aria-label="Демонстрации">
+    <div class="topics" role="tablist" aria-label="Демонстрации"><button role="tab" id="topic0" aria-selected="true" aria-controls="stage" tabindex="0">NumLock</button><button role="tab" id="topic1" aria-selected="false" aria-controls="stage" tabindex="-1">Формулы</button><button role="tab" id="topic2" aria-selected="false" aria-controls="stage" tabindex="-1">Единицы</button><button role="tab" id="topic3" aria-selected="false" aria-controls="stage" tabindex="-1">Валюты</button><button role="tab" id="topic4" aria-selected="false" aria-controls="stage" tabindex="-1">История</button><button role="tab" id="topic5" aria-selected="false" aria-controls="stage" tabindex="-1">Функции</button></div>
+    <div class="stage" id="stage" role="tabpanel" aria-labelledby="topic0">
+      <div class="frame"><img id="scene" src="images/numlock-ru.png" width="680" height="408" alt="Два нажатия NumLock открывают и скрывают Ekvumo. Индикатор цифрового блока остаётся включённым."></div>
+      <div class="caption"><button id="mode" title="Показать стоп-кадр" aria-label="Показать стоп-кадр"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M8 5v14M16 5v14"/></svg></button><div id="caption" aria-live="polite">Первое нажатие открывает калькулятор, второе — скрывает. Цифровой блок остаётся включённым.</div></div>
+    </div>
+   </div>
+  </section>
+  <section class="lower">
+   <div class="grid split">
+    <a class="sample" href="images/ekvumo-main-ru.png" target="_blank" title="Открыть скриншот" rel="noopener"><img src="images/ekvumo-main-ru.png" alt="Окно Ekvumo с формулой для расчёта давления, результатом 625 кПа и историей вычислений" width="780" height="405"></a>
+    <div class="about">
+     <h2>Всё в одном окне</h2><p>Формула, результат и история всегда перед глазами. По мере ввода Ekvumo подсказывает функции, константы и единицы измерения.</p>
+     <dl aria-label="Клавиши по умолчанию"><div><dt><kbd>Enter</kbd></dt><dd>Сохранить расчёт и очистить поле ввода</dd></div><div><dt><kbd>Ctrl</kbd> + <kbd>Enter</kbd></dt><dd>Сохранить расчёт и продолжить с неокруглённым результатом</dd></div><div><dt><kbd>F1</kbd></dt><dd>Открыть шпаргалку по клавишам</dd></div></dl>
+    </div>
+   </div>
+  </section>
+ </main>
+ <footer class="grid"><strong>Ekvumo Calculator</strong><a href="https://sourcecraft.dev/grand-storm/ekvumo-calculator/" target="_blank" rel="noopener noreferrer">SourceCraft<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://github.com/Tama-gon/Ekvumo-Calculator-Releases/releases" target="_blank" rel="noopener noreferrer">Выпуски на GitHub<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://tally.so/r/8NdPBP" target="_blank" rel="noopener noreferrer">Обратная связь<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></footer>
+ <script type="application/json" id="demos">{"entries":[{"gif":"images/numlock-ru.gif","poster":"images/numlock-ru.png","alt":"Два нажатия NumLock открывают и скрывают Ekvumo. Индикатор цифрового блока остаётся включённым.","text":"Первое нажатие открывает калькулятор, второе — скрывает. Цифровой блок остаётся включённым."},{"gif":"images/formula-ru.gif","poster":"images/formula-ru.png","alt":"Пробел выделяет сумму 1 + 2. Сумма делится на 3, дробь умножается на 4.","text":"Наберите \u003ccode>1 + 2\u003c/code> и нажмите \u003ccode>Пробел\u003c/code>, чтобы выделить сумму. Введите \u003ccode>/3\u003c/code>, и сумма окажется в числителе."},{"gif":"images/units-ru.gif","poster":"images/units-ru.png","alt":"Расчёт давления с ускорением свободного падения и перевод результата из МПа в кПа.","text":"Рассчитайте давление с учётом силы тяжести. Нажмите \u003ccode>End\u003c/code> и смените единицу результата с МПа на кПа."},{"gif":"images/currency-ru.gif","poster":"images/currency-ru.png","alt":"100 USD и 200 CNY переводятся в рубли по условным курсам.","text":"Сложите 100 долларов и 200 юаней, а результат выведите в рублях. Курсы в примере условные."},{"gif":"images/history-ru.gif","poster":"images/history-ru.png","alt":"Вставка результата, выражения и одного числа из истории с помощью Ctrl.","text":"Щёлкните по формуле или результату, чтобы повторно использовать их. Удерживайте \u003ccode>Ctrl\u003c/code>, чтобы вставить одно число."},{"gif":"images/functions-ru.gif","poster":"images/functions-ru.png","alt":"Ввод 5², квадратного корня из 25 и выбор cos из подсказок.","text":"Наберите степень или корень с клавиатуры. Начните набирать \u003ccode>cos\u003c/code> и нажмите \u003ccode>Tab\u003c/code>, чтобы принять подсказку."}],"words":{"stop":"Показать стоп-кадр","play":"Воспроизвести GIF","stopIcon":"\u003csvg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath stroke-width=\"3.5\" d=\"M8 5v14M16 5v14\"/>\u003c/svg>","playIcon":"\u003csvg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\u003cpath d=\"M6 4v16l13-8Z\" fill=\"currentColor\"/>\u003c/svg>"}}</script>
+ <script src="ekvumo.js"></script></body></html>
