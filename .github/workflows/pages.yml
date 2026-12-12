@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
     paths: ['docs/**', '.github/workflows/pages.yml']
-  release:
-    types: [published, edited, unpublished, deleted]
+  workflow_run:
+    workflows: ['Ekvumo release event']
+    types: [completed]
   workflow_dispatch:
 
 permissions:
